@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Student Enrollment Form</title>
+    <style>
+        body {
+            background-color: beige;
+            font-family: Arial, sans-serif;
+        }
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 6px;
+            margin-bottom: 12px;
+        }
+        label {
+            margin-right: 10px;
+        }
+        p {
+            font-weight: bold;
+        }
+        .checkbox-group, .radio-group {
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+    <form action="/submit-data" method="post">
+        <p>Student Details</p>
+
+        <label for="firstName">First Name:</label>
+        <input id="firstName" name="firstName" type="text" required />
+
+        <label for="lastName">Last Name:</label>
+        <input id="lastName" name="lastName" type="text" required />
+
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="myAge">Age:</label>
+        <input id="myAge" name="myAge" type="text" required />
+
+        <p>Please select your gender:</p>
+        <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </div>
+
+        <p>Qualifications</p>
+        <div class="checkbox-group">
+            <input type="checkbox" name="Qual" value="GCSE" id="gcse">
+            <label for="gcse">GCSE</label><br/>
+
+            <input type="checkbox" name="Qual" value="A-level" id="alevel">
+            <label for="alevel">A-level</label><br/>
+
+            <input type="checkbox" name="Qual" value="Higher National Certificate" id="hnc">
+            <label for="hnc">Higher National Certificate/Level 4</label><br/>
+
+            <input type="checkbox" name="Qual" value="HND" id="hnd">
+            <label for="hnd">Foundation Degree/HND/DipHE/Level 5</label><br/>
+
+            <input type="checkbox" name="Qual" value="B.Sc" id="bsc">
+            <label for="bsc">Bachelor Degree/Graduate diploma or Certificate/Level 6</label><br/>
+
+            <input type="checkbox" name="Qual" value="Master Degree" id="master">
+            <label for="master">Master Degree/PGCE/Level 7</label><br/>
+
+            <input type="checkbox" name="Qual" value="PhD" id="phd">
+            <label for="phd">PhD/Level 8</label><br/>
+        </div>
+
+        <input type="submit" value="Submit" />
+    </form>
+</body>
+</html>
